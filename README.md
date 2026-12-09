@@ -9,6 +9,7 @@ Built for Assignment 1 of *Multimodal Information Retrieval* (S1-26_AIMLCZG543),
 | File | What it is |
 |---|---|
 | `MIR_Assignment1_Group25.ipynb` | Executed notebook: theory, worked examples, code, results and analysis |
+| `MIR_Assignment1_Group25.pdf` | PDF of the executed notebook (submission format, A4) |
 | `MIR_Assignment1_Group25.html` | Static HTML export of the executed notebook |
 | `build_notebook.py` | Script that generates the notebook (Markdown and code cells) with `nbformat` |
 | `results/*.csv` | Metric tables written by the notebook |
