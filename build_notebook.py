@@ -25,13 +25,13 @@ md(r"""
 
 **Group 25**
 
-| # | Name |
-|---|------|
-| 1 | HAMZA AZIZ |
-| 2 | G SHRUTI |
-| 3 | HAMDAAN AZIZ |
-| 4 | ARYAN BHATNAGAR |
-| 5 | VANSHITA THAKUR |
+| # | Name | BITS ID |
+|---|------|---------|
+| 1 | HAMZA AZIZ | 2024AC05133 |
+| 2 | G SHRUTI | 2024AC05668 |
+| 3 | HAMDAAN AZIZ | 2025AA05440 |
+| 4 | ARYAN BHATNAGAR | 2025AA05743 |
+| 5 | VANSHITA THAKUR | 2025AA05744 |
 
 **Problem statement (summary).** A financial and legal advisory firm holds annual reports, SEC-style filings, regulatory disclosures, contracts, court filings and scanned pages with tables and charts. Analysts need the most relevant *evidence pages* for a natural-language query. We build a search engine over the MMDocIR training corpus that covers five phases: classical IR, dense retrieval, two-stage re-ranking, evaluation, and a multimodal (text + page image) extension.
 
