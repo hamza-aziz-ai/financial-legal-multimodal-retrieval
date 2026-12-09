@@ -1,0 +1,18 @@
+# Python 3.12. Install torch with the CUDA wheel for your GPU first, e.g.:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1
+numpy==2.5.4
+pandas==3.1.2
+pyarrow==26.0.1
+pillow==13.0.0
+matplotlib==3.11.2
+nltk==3.10.4
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+transformers==5.27.0
+safetensors==0.8.0
+huggingface-hub==2.6.0
+open-clip-torch==4.2.2
+python-doctr==1.2.0
+nbconvert==7.17.2
+ipykernel==7.4.0
